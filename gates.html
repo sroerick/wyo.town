@@ -8,6 +8,7 @@
 <link rel='stylesheet' href='brand/fonts/plexmono.css' />
 <link rel='stylesheet' href='brand/brand.css' />
 <link rel='stylesheet' href='styles/main.css' />
+<link rel='stylesheet' href='styles/night.css' />
 <style>
 .letter-body{max-width:44rem;margin:0 auto;padding:72px 18px;}
 .letter-line{font-size:1.1rem;line-height:1.65;margin:0 0 1.4em;}
@@ -30,15 +31,53 @@
 
     <p class='letter-line sign'>Gated execution &mdash; the human-approval lane</p>
     <table class='rec-table'>
-<tr><td>[hollis][INSTALL] wg1 peer-metrics collector: root cron + sn</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
-<tr><td>MAINFRAME: raw-SQL commit check - a224976d (gomodel bootstra</td><td class="mono">CODE &amp;rarr; LOGIC-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][INSTALL] wg1 peer-metrics collector: root cron + sn</td><td class="mono">APPROVED</td><td>open</td></tr>
+<tr><td>VPN FIX: restore phone peer vCFk on .3 (swap out never-conne</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][DIAG] gomodel start failure: capture daemon log + r</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>VPN FINAL: .4 = bDbuW35 (restore working pairing, rV166 reti</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][DIAG] gomodel daemonize silent death: exec as _gomo</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>MAINFRAME: raw-SQL commit check - a224976d (gomodel bootstra</td><td class="mono">CODE &amp;rarr; LOGIC-REVIEW</td><td>open</td></tr>
+<tr><td>VPN FORK: fresh-key temp peer .5 - live only, 30s handshake </td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][INSTALL] gomodel dashboard UI assets (release artif</td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>VPN FORK: capture filtered to tuna IP (gregor)</td><td class="mono">APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][DIAG] gomodel full log + 10s liveness with full out</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>FAULT REPORT: tree/get 404 windows, read-burst correlation -</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>PF BASELINE: capture post-repair state (00:16 corruption cyc</td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>EMERGENCY DIAG v4: wg show + udp7111 capture (fixed paths, s</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][START] gomodel: fire daemonizer + patient health po</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>VPN CONSOLIDATE: .4 = fresh key rV166, temp .5 removed, file</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
 <tr><td>RESEED: prod main workout+filmstrip (workout panes 10-23)</td><td class="mono">CODE</td><td>open</td></tr>
-<tr><td>[hollis][INSTALL] gomodel root bootstrap: user, binary, env,</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
-<tr><td>DEPLOY: wyo.town marketing site (github sroerick/wyo.town) i</td><td class="mono">SPEC &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][FIX] gomodel v3: proper double-fork daemonization (</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>VPN STATUS: wg show + capture (is gregor&#x27;s initiation arrivi</td><td class="mono">APPROVED &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][FIX] wg-peer-collector v2 - multi-peer parse (endpo</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][FIX] unbound repair: rebuild corrupted rpz section </td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>VPN FIX v2: peer-egress-guard - roerick rules, robust insert</td><td class="mono">APPROVED</td><td>open</td></tr>
+<tr><td>FIX: restart gregor xmpp node on wyo (wedged turn loop)</td><td class="mono">HUMAN-REVIEW &amp;rarr; HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>EMERGENCY DIAG v3: VPN down - pf+wg triage (pure script)</td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>VPN: add gregor peer bDbuW35 on .4 (slot displaced by phone </td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>[hollis][DIAG] gomodel post-start death: liveness watch 6s +</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>[hollis][INSTALL] gomodel root bootstrap: user, binary, env,</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>VPN FIX: peer-egress-guard (roerick rules) - block private/C</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>DEPLOY: wyo.town marketing site (github sroerick/wyo.town) i</td><td class="mono">SPEC</td><td>open</td></tr>
 <tr><td>VAULTWARDEN: 15-min signup window for gregor account (org se</td><td class="mono">SPEC</td><td>open</td></tr>
-<tr><td>INSTALL: doasq-exec v3 approvers patch (roerick-only accept </td><td class="mono">CODE</td><td>open</td></tr>
-<tr><td>[hollis] pkg_add chromium - UI-test gate (doasq v2)</td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
-<tr><td>TEST: doasq-exec v3 execution-path exercise (harmless: id + </td><td class="mono">CODE &amp;rarr; LOGIC-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][INSTALL] manna stream: wg1-only daily feed service </td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>COLLECTOR v3: positional tx/rx parse + live verify</td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>[hollis][FIX] gomodel rc.d v2 - daemon died on terminal clos</td><td class="mono">APPROVED</td><td>open</td></tr>
+<tr><td>VPN ROTATE: pre/post wg state around 8s capture (gregor .4 v</td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>INSTALL: doasq-exec v3 approvers patch (roerick-only accept </td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>EMERGENCY DIAG: VPN down - pf+wg read-only triage on wyo</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>VPN KEYFORK: tuna arrivals on 7111 + full wg state (is his k</td><td class="mono">HUMAN-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
+<tr><td>VPN PSK CHECK: wg show dump (is .4 carrying a preshared key?</td><td class="mono">APPROVED</td><td>open</td></tr>
+<tr><td>DIAG: gregor xmpp node - rcctl says failed, session exists, </td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>[hollis][INSTALL] DNS guard: lust blocklist (StevenBlack por</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>EMERGENCY DIAG: ISP netscan complaint - pf states + wg trans</td><td class="mono">APPROVED</td><td>open</td></tr>
+<tr><td>[hollis][FIX] multi-user deploy: git-group the site dirs + r</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>[hollis][FIX v2] multi-user deploy: idempotent (skip absent </td><td class="mono">HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>VPN PORTFORK: tuna capture split by port (gregor wg1 vs pip </td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>[hollis][FIX] gomodel: kill root-run instance; daemonizer v2</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>DIAG: deploy relay wyo-to-vultr blocked at packet level - ch</td><td class="mono">HUMAN-REVIEW &amp;rarr; HUMAN-REVIEW</td><td>open</td></tr>
+<tr><td>[hollis] pkg_add chromium - UI-test gate (doasq v2)</td><td class="mono">TODO</td><td>open</td></tr>
+<tr><td>TEST: doasq-exec v3 execution-path exercise (harmless: id + </td><td class="mono">LOGIC-REVIEW &amp;rarr; APPROVED</td><td>open</td></tr>
     </table>
 
     <p class='letter-line sign'>Enforcement events</p>
