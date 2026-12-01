@@ -60,7 +60,7 @@ h1.page-title { font-family: var(--sign); font-size: clamp(2rem, 5vw, 3.1rem); l
 
 /* Chart */
 .chart-wrap { border: 2px solid var(--snow); background: var(--ink); padding: 14px 16px; margin-top: 14px; }
-.chart-svg { width: 100%; height: 150px; display: block; }
+.chart-svg { width: 100%; height: auto; aspect-ratio: 840 / 170; display: block; }
 
 /* Tables */
 .table-scroll { overflow-x: auto; border: 2px solid var(--snow); background: var(--ink); }
@@ -190,7 +190,7 @@ a.sha-link:hover { color: var(--aqua); }
         <span class='mono' style='font-size:0.78rem;font-weight:700'>14-DAY MERGED COMMITS &amp; PASS VOLUME (UTC)</span>
         <span class='mono' style='font-size:0.74rem;opacity:0.75' id='meta-line'>waiting for snapshot&hellip;</span>
       </div>
-      <svg id='vel-chart' class='chart-svg' viewBox='0 0 840 150' preserveAspectRatio='none' aria-label='14-day merged commits chart'></svg>
+      <svg id='vel-chart' class='chart-svg' viewBox='0 0 840 170' preserveAspectRatio='xMidYMid meet' aria-label='14-day merged commits chart'></svg>
     </div>
   </div>
 </div>
@@ -415,7 +415,7 @@ a.sha-link:hover { color: var(--aqua); }
       svg.innerHTML = '';
       return;
     }
-    const W = 840, H = 150, padL = 32, padR = 10, padT = 18, padB = 26;
+    const W = 840, H = 170, padL = 38, padR = 12, padT = 24, padB = 30;
     const plotW = W - padL - padR, plotH = H - padT - padB;
     const maxC = Math.max(10, ...daily.map(d => d.commits || 0));
     const step = plotW / daily.length;
